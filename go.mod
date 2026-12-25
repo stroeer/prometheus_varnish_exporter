@@ -1,6 +1,6 @@
 module github.com/jonnenauha/prometheus_varnish_exporter
 
-go 1.25.3
+go 1.26.12
 
 require github.com/prometheus/client_golang v1.23.2
 
